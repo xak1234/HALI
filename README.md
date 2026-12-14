@@ -4,7 +4,24 @@
 
 HALI is free. No account, activation code or subscription is needed to use the desktop companion.
 
+[![HALI riding a motorcycle beside the movement, dance and training controls](images/01-Motorcycle-and-movement.webp)](images/01-Motorcycle-and-movement.webp)
+
 Give HALI a desk beside your taskbar, set up a hammock, or send her across your screen on a motorcycle. Change her hairstyle, outfit and proportions, build a dance sequence and preview her English voice. The 3D avatar, compact 2D face, editors and local voice work offline.
+
+<table>
+  <tr>
+    <td width="42%"><a href="images/02-Furniture-and-laptop.webp"><img src="images/02-Furniture-and-laptop.webp" alt="HALI using her laptop beside the desk, rocking chair and hammock settings"></a></td>
+    <td width="42%"><a href="images/03-Body-adjuster.webp"><img src="images/03-Body-adjuster.webp" alt="HALI’s appearance editor with hairstyle, suit colour and body proportions"></a></td>
+    <td width="16%"><a href="images/04-HALI-portrait.webp"><img src="images/04-HALI-portrait.webp" alt="Illustrated portrait of HALI against a circular blue window"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Furniture and laptop</td>
+    <td align="center">Body adjuster</td>
+    <td align="center">Artwork</td>
+  </tr>
+</table>
+
+Select any image to see it full size. The desktop scenes use a promotional wallpaper.
 
 ## Get started
 
