@@ -1,6 +1,10 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.1 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.1/HALI-1.3.1-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [Download on itch.io](https://mateusrod3.itch.io/hali-desktop-companion)
+[**Download HALI 1.3.2 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.2/HALI-1.3.2-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+
+**New in 1.3.2**
+
+This GitHub update fixes the head spin that could happen while HALI was standing still or holding a sign. She also returns to her normal stance after adjusting her shoes. Use the Windows ZIP above for this fix.
 
 HALI is free. No account, activation code or subscription is needed to use the desktop companion.
 
@@ -31,10 +35,10 @@ Select any image to see it full size. The desktop scenes use a promotional wallp
 2. Choose **Extract All** and use a fresh folder. Keep the entire folder together.
 3. Open **HALI.exe**. Right-click the avatar for controls, drag to move, or double-click to chat.
 
-Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.1/HALI-1.3.1-Windows-x64.zip.sha256) using PowerShell.
+Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.2/HALI-1.3.2-Windows-x64.zip.sha256) using PowerShell.
 
 ~~~powershell
-Get-FileHash .\HALI-1.3.1-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\HALI-1.3.2-Windows-x64.zip -Algorithm SHA256
 ~~~
 
 AI chat is optional. Bring your own local model, provider account or agent gateway. HALI includes no chat model or API credits.
@@ -43,7 +47,7 @@ AI chat is optional. Bring your own local model, provider account or agent gatew
 
 Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. The Octogon button stays in the header when you switch tabs.
 
-<a href="images/08-Desktop-controls.jpg"><img width="410" alt="HALI 1.3.1 movement controls, body adjuster, dance studio and Octogon button" src="images/08-Desktop-controls.jpg"></a>
+<a href="images/08-Desktop-controls.jpg"><img width="410" alt="HALI movement controls, body adjuster, dance studio and Octogon button" src="images/08-Desktop-controls.jpg"></a>
 
 ## Full body editor
 
