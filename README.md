@@ -1,6 +1,6 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.0 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.0/HALI-1.3.0-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [Download on itch.io](https://mateusrod3.itch.io/hali-desktop-companion)
+[**Download HALI 1.3.1 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.1/HALI-1.3.1-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [Download on itch.io](https://mateusrod3.itch.io/hali-desktop-companion)
 
 HALI is free. No account, activation code or subscription is needed to use the desktop companion.
 
@@ -31,13 +31,19 @@ Select any image to see it full size. The desktop scenes use a promotional wallp
 2. Choose **Extract All** and use a fresh folder. Keep the entire folder together.
 3. Open **HALI.exe**. Right-click the avatar for controls, drag to move, or double-click to chat.
 
-Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.0/HALI-1.3.0-Windows-x64.zip.sha256) using PowerShell.
+Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.1/HALI-1.3.1-Windows-x64.zip.sha256) using PowerShell.
 
 ~~~powershell
-Get-FileHash .\HALI-1.3.0-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\HALI-1.3.1-Windows-x64.zip -Algorithm SHA256
 ~~~
 
 AI chat is optional. Bring your own local model, provider account or agent gateway. HALI includes no chat model or API credits.
+
+## Desktop controls
+
+Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. The Octogon button stays in the header when you switch tabs.
+
+<a href="images/08-Desktop-controls.jpg"><img width="410" alt="HALI 1.3.1 movement controls, body adjuster, dance studio and Octogon button" src="images/08-Desktop-controls.jpg"></a>
 
 ## Full body editor
 
@@ -160,11 +166,15 @@ Reminder delays use whole minutes from 1 to 43,200. Keep HALI running for alerts
 - **Voice** — Preview the bundled Azelma voice or choose an installed Windows voice. Read new replies aloud, mute speech or choose **Stop speaking**. Chat uses typed input and needs no microphone.
 - **Compact face** — Run `.\HALI.exe --face` from the extracted folder in PowerShell. Drag the ring to move it or right-click the ring to exit. Run `.\HALI.exe --controls` for the main controls.
 
-## Octogon is coming soon
+## Watch Octogon for free
+
+Choose **Upgrade to Octogon** in the header of any HALI controls tab or in the avatar menu. Select **View league standings** to see team positions, levels, records and points. Pick a fighter to view their kit. Spectators need no account or card.
+
+[![The Octogon spectator view with a fighter and the live league standings](images/09-Octogon-spectator.jpg)](images/09-Octogon-spectator.jpg)
 
 Registration, checkout and competitive play are closed. Opening Octogon starts no trial and takes no payment.
 
-When the league opens, everyone can follow the standings free of charge. Training and competing will require an optional membership. **One public team name is included.** Use the same free itch.io account to recover your team on another PC, whichever download site you used.
+When registration opens, training and competing will require an optional membership. **One public team name is included.** Use the same free itch.io account to recover your team on another PC, whichever download site you used.
 
 The planned membership includes **7 days free, then £1 automatically each week until cancelled**. A card will be required through Stripe Checkout. One trial per account. Cancel anytime, including during the trial to avoid the first payment. HALI stays free.
 

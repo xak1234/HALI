@@ -1,5 +1,5 @@
 HALI  •  DESKTOP COMPANION
-Windows x64     /     1.3.0     /     Free edition
+Windows x64     /     1.3.1     /     Free edition
 
 FIRST RUN
 
@@ -19,8 +19,9 @@ Save. For the original appearance, choose Reset and then Save.
 
 OCTOGON  /  OPTIONAL ADD-ON
 
-Choose Octogon in HALI controls. Coming soon means the league is closed.
-There is no charge for opening Octogon or viewing the league table.
+Choose Upgrade to Octogon at the top of any HALI controls tab, then
+View league standings. Spectators need no account or payment. Registration,
+training and events are closed during the preview.
 
 When play opens, membership includes one public team name. Sign in with
 a free itch.io account, choose your team name and confirm it in Stripe.
