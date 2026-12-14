@@ -1,0 +1,107 @@
+HALI  •  DESKTOP COMPANION
+Windows x64     /     1.3.0     /     Free edition
+
+FIRST RUN
+
+Extract the entire ZIP into a new folder. Open HALI.exe and keep the
+resources folder beside it. Windows 10 or 11 x64 and WebGL 2 are required.
+The app is unsigned. Verify the source of your download before opening it.
+
+HALI is free. No purchase, account or code is needed. If upgrading, close
+both views and use a fresh folder. Keep your existing Windows profile.
+Your avatar, editors and local voice can run offline.
+
+MESSAGES
+
+Double-click HALI to open chat. Select Aa or press Ctrl + comma to change
+the font, size, colours and message style. Preview the result and select
+Save. For the original appearance, choose Reset and then Save.
+
+OCTOGON  /  OPTIONAL ADD-ON
+
+Choose Octogon in HALI controls. Coming soon means the league is closed.
+There is no charge for opening Octogon or viewing the league table.
+
+When play opens, membership includes one public team name. Sign in with
+a free itch.io account, choose your team name and confirm it in Stripe.
+Use the same account to recover the team from either download site.
+Start the seven-day free trial in Stripe Checkout. A card is required.
+After seven days, Stripe automatically charges £1 every week until you
+cancel. To avoid the first payment, cancel before the trial ends.
+Select Manage or cancel in Octogon to stop renewal at any time.
+Your access lasts until the end of the trial or paid period. Read
+SETUP.html before registering. Your team name is public and permanent.
+
+UPDATES
+
+Right-click HALI and choose Check for HALI updates. Use GitHub or
+itch.io to get the latest Windows release. For ZIPs, close HALI and extract
+the full update into a new folder. Keep your Windows profile.
+
+Keep SETUP.html handy. Open it in your browser for the complete setup
+guide including Hermes, OpenClaw, voice, permissions and troubleshooting.
+
+HALI controls open on first use. Right-click HALI for the menu,
+double-click her to chat and drag her or her furniture to reposition.
+Launching HALI.exe a second time opens the controls.
+
+MOVEMENT
+
+Choose Body adjuster for head and body proportions, hairstyles, colours
+and suit. Save applies changes to your desktop avatar.
+Dance studio lets you preview, edit, save and play a routine on the
+desktop. Start with HALI’s eight-move signature, the original five moves
+or the seven-move showcase. Use New to start a separate routine.
+
+Choose Motorcycle, Helicopter, Parachute, dance and gym actions on the
+Movement tab. Let the current move finish before starting another.
+Use Stop routine to end training or a pole performance. Wear sunglasses
+is remembered. Turning it off keeps them off in the rocking chair too.
+On Furniture, show or hide the desk and stool, rocking chair, hammock or
+exercise pole. The pole starts hidden. Bring HALI back returns her to
+your main display when she is free.
+Choose Furniture, turn on Desk and stool, then select Sit and type.
+HALI sits down, opens the laptop and types with both hands. When
+standing, she holds it in one hand and types with the other.
+
+CHAT AND AGENT ACTIONS
+
+Open Agents. Choose Hermes Agent, OpenClaw, LM Studio, Ollama, OpenAI,
+DeepSeek or Custom server. Use your own gateway or model credentials.
+Choose Detect, check the target, optionally Test, then Save & use.
+Test sends a short prompt. Some providers charge for requests.
+
+HALI asks before sending a chat task to Hermes or OpenClaw. Gateways
+can use tools on their own hosts. Review each gateway's permissions.
+Stop interrupts HALI's request. Check the gateway if work has started.
+
+Enable HALI actions to allow local commands. Use the individual boxes to
+control movement, notes and desktop actions. Apps, links, notes and
+reminders require Allow once. Use /do bike or /remind 15 Make tea.
+Keep HALI running to see reminders on time.
+
+VOICE
+
+Use Voice, Preview voice to hear Azelma from the included English
+Kyutai Pocket TTS engine. It runs locally on the CPU and needs AVX2.
+For an older CPU or another accent choose an installed Windows voice.
+Spoken replies start muted. Tick Read new replies aloud and Save or
+click the speaker in chat. Stop speaking interrupts audio. Only the first
+1,200 characters of long replies are read aloud. Type to chat. HALI does
+not record your microphone. Voice settings control the 3D companion.
+
+COMPACT FACE AND EXIT
+
+The itch app launcher can select HALI face. From an extracted folder,
+run HALI.exe --face to start the separate compact 2D face. Drag its ring
+to move it and right-click the ring to exit. To exit the 3D app, right-click
+the avatar and choose Close HALI.
+
+PRIVACY
+
+HALI remembers chat across launches only when you enable Resume.
+Keys and saved chat use Windows encryption. Providers may store their own
+copies. Local notes are plain text. See SETUP.html for storage locations,
+Forget, New chat and recovery.
+
+See CREDITS.txt for software and voice licences.

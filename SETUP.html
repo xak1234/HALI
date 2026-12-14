@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>HALI · Windows setup and agent guide</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding:20px}body{margin:0;background:#100f18;color:#f4efff;font:16px/1.6 'Segoe UI',system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:32px clamp(16px,5vw,70px) 80px}
+h1,h2,h3{line-height:1.2}h1{font-size:clamp(32px,5vw,54px);margin:12px 0 14px}h2{margin:0 0 14px;font-size:28px}h3{margin:24px 0 6px;font-size:19px;color:#dcc8ff}
+header{padding:34px 0 24px}header b,section>small{font-size:13px;font-weight:700;letter-spacing:.13em;color:#90ead6;text-transform:uppercase}
+section{padding:32px 0;border-top:1px solid #393449}p,li,td{color:#d1ccde}p{margin:8px 0 14px}strong{color:#fff}a{color:#cbb0ff;text-underline-offset:3px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 34px}nav a{padding:6px 12px;border-radius:7px;border:1px solid #4c4266;background:#211c31;text-decoration:none}
+aside{margin:15px 0;padding:14px 18px;background:#1a2d2c;color:#b7f2e2;border-left:3px solid #80e7d1}aside.warn{background:#302519;color:#ffdfac;border-left-color:#edb979}
+code,pre{font:14px/1.6 Consolas,monospace;color:#ede1ff;word-break:break-word;overflow-wrap:anywhere}code{background:#292339;padding:2px 4px;border-radius:4px}
+pre{background:#1e192b;padding:14px 18px;border-radius:10px;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:10px;vertical-align:top;text-align:left;border-bottom:1px solid #393449;overflow-wrap:anywhere}th{background:#252035}
+li{margin:6px 0}ol,ul{padding-left:24px}li::marker{color:#c2a2ff}summary{cursor:pointer;color:#d6bbff;font-weight:600}details{padding:10px 0}
+@media(max-width:620px){td,th{padding:5px;font-size:13px}code{font-size:12px}}
+@media print{body{background:white}*{color:#151220!important;background:transparent!important}nav{display:none}h2,h3{break-after:avoid}tr,pre{break-inside:avoid}section{padding:12px 0}}
+</style></head>
+<body><main>
+<header><b>HALI &nbsp; / &nbsp; Windows x64 &nbsp; / &nbsp; Free edition 1.3.0</b><h1>Your desktop companion</h1>
+<p>Start with the avatar. Add a voice, a chat model or a full agent when you are ready. Keep this guide beside HALI.exe. It opens offline and contains no external scripts or trackers.</p></header>
+<nav><a href="#install">Install</a><a href="#octogon">Octogon</a><a href="#desktop">Desktop</a><a href="#connect">Connections</a><a href="#hermes">Hermes</a><a href="#openclaw">OpenClaw</a><a href="#providers">Other models</a><a href="#actions">Permissions</a><a href="#voice">Voice</a><a href="#privacy">Data</a><a href="#help">Fix a problem</a></nav>
+<section id="install"><small>01 / First launch</small><h2>Extract and start</h2>
+<p>Use a Windows 10 or 11 x64 PC with WebGL 2 graphics and at least 1 GB of free space for extraction. The English voice needs an AVX2-capable CPU. The Windows speech option works without that engine. This build is unsigned. Verify the source of your copy before running it.</p>
+<ol><li>Choose <strong>Extract All</strong> in File Explorer. Keep the files together in a new folder. Run <strong>HALI.exe</strong> from that folder. No developer tools are needed.</li>
+<li>Open <strong>HALI.exe</strong>. No purchase, key or account is required. Choose the 3D avatar or the compact face. Both views work offline.</li></ol>
+<aside>Close both views before updating. Extract the entire new ZIP to a fresh folder. Settings stay in your Windows profile.</aside></section>
+<section id="appearance"><h2>Personalise messages</h2>
+<p>Double-click HALI to open chat. Select <strong>Aa</strong> or press <strong>Ctrl + comma</strong> to preview a theme, font, size, bold or italic text, and custom text, background and accent colours. Choose Conversation, Compact or Bubbles. Save keeps the changes on this PC. Cancel or Escape discards them. To return to the defaults choose Reset and then Save. Low-contrast colours are adjusted for readability.</p>
+<p>Enter sends your message. Shift + Enter starts a new line. Scroll back to read an earlier reply, then choose Latest to catch up. A request for permission has its own Allow once and Decline buttons.</p></section>
+<section id="octogon"><h2>Octogon · Fight Camp</h2>
+<p>Open <strong>Octogon</strong> in HALI controls or the avatar menu. <strong>Coming soon</strong> means the league is closed. Opening the window does not start a trial or take payment.</p>
+<p>When standings open, all HALI users can view the table without subscribing. Choose a fighter to see their kit, league position and points. Level is the average of their 23 skills. Only active trial members and subscribers can train, register and compete.</p>
+<h3>Seven days free, then £1 a week</h3>
+<p>One public team name is included at no extra cost. Choose <strong>Sign in with itch.io</strong>, check the reference matches in HALI and your browser, then sign in to a free account. Only approve requests you started. Return to <strong>Check access</strong> and choose a permanent public name of 3–22 characters. One trial per itch.io account. Choose <strong>Start 7-day trial</strong> and confirm in Stripe Checkout with your card. The trial starts when checkout completes. After seven days Stripe charges £1 automatically each week until you cancel. Cancel before the trial ends to avoid the first charge.</p>
+<p>Choose <strong>Manage or cancel</strong> in Octogon at any time and confirm cancellation in Stripe. You keep access for the rest of the trial or paid week. Closing or uninstalling HALI does not cancel. If you return after expiry, a new subscription starts at £1 immediately. The base app stays yours.</p>
+<ol><li>After checkout choose <strong>Check access</strong>. Open <strong>Fight kit</strong> to choose a hat, top, boxing gloves, boots, colours and fighter number. Save the kit. It changes your appearance only.</li>
+<li>Your team is registered when Stripe confirms your trial or subscription. Choose <strong>Check access</strong> to enter. To recover your team after a new download, use the same itch.io sign-in. Signing out on this PC does not stop billing.</li>
+<li>Each ranked drill lasts 18 seconds. Follow the left or right cue and tap the matching button or arrow key when the moving marker is in the green zone. Only the first press of each window counts. Hit 3 of 6 to earn XP. Each team can earn 20 drill rewards per UK day, resetting at midnight. Missed or cancelled drills use no allowance. Members can practise locally without a daily limit. Local practice never changes your league position.</li>
+<li>Choose a tactic for each of three rounds in Fight plan. Open <strong>Leagues</strong> to see the full table. Challenge an available team or accept an invitation. Each team can fight once a day at 12:00 UK time. Both teams can be offline. Your plan and kit lock when you send a challenge and the other team’s lock when they accept. Results appear at noon. Open <strong>Replays</strong> to watch later. A win earns three points, a draw one and a loss zero. Videos stay in Downloads/HALI-Octogon.</li></ol>
+<p>Online play requires apps.franks.games. The membership service stores a protected itch.io account reference, team name, Stripe identifiers and membership status. Windows protects your local sign-in. Stripe handles card details. The league receives a short-lived access ticket. It stores your public team name, avatar, training, tactics and results. Viewers see standings and kits. Players also see plans and replays. The league never needs your chat history or AI keys.</p>
+<p>Choose <strong>Check for updates</strong> in HALI controls. HALI checks the GitHub and itch.io releases. For a manual update, close HALI and extract the new ZIP into a fresh folder. Keep your existing Windows profile. The league keeps your registered team and ranked progress.</p></section>
+<section id="desktop"><small>02 / Controls</small><h2>Arrange the desktop</h2>
+<p>Under <strong>Furniture</strong>, enable <strong>Desk and stool</strong> and choose <strong>Sit and type</strong>. HALI walks to the stool and opens the laptop on the desk. The view tilts slightly to show her hands on the keys. When she puts it away, the normal view returns. In the standing pose she supports the laptop with her left hand and types with her right.</p>
+<p>The body editor and desktop share the same corrected leg mesh. Your saved proportions still apply. If you change her height or leg length, close and reopen HALI so that the furniture is sized to her new proportions.</p>
+<p>Drag HALI or an item of furniture to move it. Right-click HALI to open the menu. Double-click her for chat. If you lose the controls, run HALI.exe again. To quit, use <strong>Close HALI</strong> on the right-click menu. Closing the controls alone keeps her running.</p>
+<ul><li><strong>Movement</strong> starts a motorcycle ride, helicopter flight, parachute descent, walk, backflip, crab walk, dance, breakdance, exercise or gesture. Wait for the current action to finish. Stop routine ends training or a pole performance. The sunglasses checkbox remembers your last choice.</li>
+<li><strong>Body adjuster</strong> changes proportions, hairstyle, hair and outfit colours. Preview changes, then save. Reset restores the editor defaults. Save again to apply them.</li>
+<li><strong>Dance studio</strong> opens three starting routines including the eight-move signature sequence. Choose New to create your own. Order the moves, preview them, name and save your sequence, then play it on the desktop. Use Stop before switching activities.</li>
+<li><strong>Furniture</strong> shows or hides the desk and stool, rocking chair, hammock and exercise pole. The pole starts hidden. Use Reset layout if positions are wrong. Bring HALI back returns her to the main display when she is free.</li>
+<li><strong>Compact face</strong> is a separate display. From the extracted folder in PowerShell run <code>.\HALI.exe --face</code>. Drag its ring or right-click the ring to exit. The main app handles chat and voice. Use <code>.\HALI.exe --controls</code> to open the main controls.</li></ul></section>
+<section id="connect"><small>03 / Connect</small><h2>Choose a service</h2>
+<p>HALI supplies the avatar, controls, English speech and connection manager. You supply the running model or gateway. You can keep one saved connection per menu entry and use one at a time. Switching presets previews the saved settings. <strong>Save &amp; use</strong> makes the selection active.</p>
+<ol><li>Open <strong>Agents</strong>. Choose a connection. If you need to change the address, do this before entering the key. Use the API address, not a dashboard or login page.</li>
+<li>Enter the key or token in the password box. Saved keys never appear in that field. Keep the key checkbox selected when reusing the same address. Changing the address clears the draft key. For an unauthenticated local model, leave it blank.</li>
+<li>Choose <strong>Detect</strong> to fetch available targets and, for Hermes, capabilities. Check the exact ID. Type it yourself if the provider does not offer model discovery.</li>
+<li><strong>Test</strong> sends a short request directly to the selected service and can incur charges. Test is optional. A gateway may process the request with its own tools. Only test a trusted service. Cancel interrupts a connection check.</li>
+<li>Choose whether to resume conversations and enable local actions. Press <strong>Save &amp; use</strong>, then <strong>Open chat</strong>. Enter sends a message. Shift+Enter starts a new line. The heading shows the active provider. Send “Reply with just the word hello” to check the full route.</li></ol>
+<aside class="warn">Use HTTP only on localhost, 127.0.0.1 or [::1]. For another PC use an authenticated HTTPS endpoint with a trusted certificate. Loopback means the PC running HALI. Keep gateways private. Do not forward their ports to the public internet or place credentials in URLs. A gateway token can grant extensive access to the host.</aside>
+</section>
+<section id="hermes"><small>04 / Agent gateway</small><h2>Hermes Agent</h2>
+<p>Use the <a href="https://hermesagent.com/docs/getting-started/installation">official installation instructions</a>. Configure the underlying provider and a compatible model in Hermes first. Test a normal conversation there. A model key authenticates Hermes to its provider. HALI uses the separate Hermes API server key.</p>
+<ol><li>In the active Hermes profile, edit <code>~/.hermes/.env</code> or the equivalent file in your configured Hermes home. Set the following values. Replace the capitalised key value with your own long, random token. Keep existing provider settings.</li></ol>
+<pre>API_SERVER_ENABLED=true
+API_SERVER_HOST=127.0.0.1
+API_SERVER_PORT=8642
+API_SERVER_KEY=REPLACE_WITH_YOUR_OWN_RANDOM_SECRET</pre>
+<ol start="2"><li>Restart the existing gateway or run <code>hermes gateway run</code> in its configured environment. Confirm the API listener starts on port 8642. Keep it running.</li>
+<li>In HALI select <strong>Hermes Agent</strong>. Use <code>http://127.0.0.1:8642/v1</code>, the API server key and <code>hermes-agent</code>. Detect, test and save.</li>
+<li>Submit a task and review the proposed destination and message. Select Allow once. Current servers advertise run support. HALI polls status and, if available, shows tool names. A capable server can send a separate approval card. HALI accepts a single identifiable request with a one-use decision. Incomplete, ambiguous or unsupported requests stop the run. Handle complex interactions in Hermes itself.</li></ol>
+<p>If run submission, status or stop is missing, HALI uses Chat Completions. In that mode progress is limited and disconnecting may leave work running. Hermes manages its own tools and memory. Use local slash commands for HALI movement. See the <a href="https://hermesagent.com/docs/user-guide/features/api-server">API server guide</a>.</p></section>
+<section id="openclaw"><small>05 / Agent gateway</small><h2>OpenClaw</h2>
+<p>Complete <a href="https://docs.openclaw.ai/start/getting-started">OpenClaw onboarding</a>, configure an agent and model, and test them in OpenClaw. Use a dedicated gateway with only the permissions you want it to have. Configure token authentication and protect the token. The Chat Completions endpoint is normally off.</p>
+<ol><li>With the correct OpenClaw profile selected, enable the HTTP route and check the configuration.</li></ol>
+<pre>openclaw config set gateway.http.endpoints.chatCompletions.enabled true --strict-json
+openclaw config validate</pre>
+<ol start="2"><li>Restart your existing gateway. If you run it in a terminal, start it with <code>openclaw gateway run --bind loopback --port 18789</code>. Only run one instance on that port.</li>
+<li>In HALI select <strong>OpenClaw</strong>. Enter <code>http://127.0.0.1:18789/v1</code> and the gateway bearer token configured by the administrator, typically <code>gateway.auth.token</code> or <code>OPENCLAW_GATEWAY_TOKEN</code>.</li>
+<li>Use <code>openclaw/default</code> or a named target returned by Detect, such as <code>openclaw/main</code>. An agent ID selects a configured OpenClaw agent. Its model is set in OpenClaw.</li>
+<li>Test, save and submit a task. HALI shows elapsed time and the final reply. Stop closes the HTTP request. Check OpenClaw for actions already performed or native approval prompts. The gateway has its own tool policy. See the <a href="https://docs.openclaw.ai/gateway/openai-http-api">HTTP interface</a>.</li></ol>
+</section>
+<section id="providers"><small>06 / Direct chat</small><h2>Local and hosted models</h2>
+<table><thead><tr><th>Choice</th><th>Usual API base</th><th>What to configure</th></tr></thead><tbody>
+<tr><td>LM Studio</td><td><code>http://127.0.0.1:1234/v1</code></td><td>Load a chat model. Start the local server in Developer. Enter its token if authentication is enabled.</td></tr>
+<tr><td>Ollama</td><td><code>http://127.0.0.1:11434/v1</code></td><td>Install a chat model first. Keep the Ollama app or service running. Select its exact name and tag.</td></tr>
+<tr><td>OpenAI</td><td><code>https://api.openai.com/v1</code></td><td>Use your API key and an available Chat Completions model. API billing is separate from the HALI download.</td></tr>
+<tr><td>DeepSeek</td><td><code>https://api.deepseek.com/v1</code></td><td>Enter your provider key. Detect and select the currently available chat model.</td></tr>
+<tr><td>Custom server</td><td>Provider's base or full <code>/chat/completions</code> URL</td><td>Use a non-streaming OpenAI-compatible Chat Completions API. Enter the model ID if /models is absent.</td></tr>
+</tbody></table>
+<p>For a remote URL include any required path prefix. No usernames, passwords, query strings, fragments or redirects are accepted in the endpoint. An API exposing only Responses, native MCP or a WebSocket needs a compatible gateway.</p></section>
+<section id="actions"><small>07 / Control</small><h2>Decide what HALI may do</h2>
+<p><strong>Gateway tasks.</strong> HALI asks before sending a chat task to a saved Hermes or OpenClaw profile. Decline keeps that message local. Approval lets the agent handle that task under its own policies. A task can involve multiple tools on the host. This may include files, commands and online services. Restrict those in the gateway before use. A Custom server is treated as direct chat and receives messages immediately.</p>
+<p><strong>Local actions.</strong> Enable HALI actions and select individual categories. Save your changes. A compatible direct model or OpenClaw can propose one HALI function per response. The slash commands below work locally once enabled, even without model tool support. They do not go to the provider.</p>
+<table><thead><tr><th>Permission</th><th>Examples</th><th>Behaviour</th></tr></thead><tbody>
+<tr><td>Avatar</td><td><code>/do bike</code><br><code>/do shades-off</code></td><td>Acts immediately when free.</td></tr>
+<tr><td>Notes</td><td><code>/note Buy bread</code><br><code>/remind 15 Make tea</code></td><td>Ask each time. Enter a delay of 1 to 43,200 whole minutes. Review or remove entries under Notes. Due reminders open Notes while running or on next launch.</td></tr>
+<tr><td>Desktop</td><td><code>/app calculator</code><br><code>/web https://itch.io</code></td><td>Ask each time. Calculator, Notepad and Paint take no arguments. Use public HTTPS addresses without credentials, local hosts or custom ports.</td></tr>
+</tbody></table>
+<h3>All movement words after /do</h3>
+<pre>bike  helicopter  chute  walk  backflip  crab
+dance  breakdance  pole-dance  pole  gym  thai-boxing  stop
+chair  hammock  desk  shades  shades-off  wave  pose
+sign  cheer  laugh  shoes  add-pole  remove-pole</pre>
+<p>Review the full action before selecting Allow once. Decline, closing chat or waiting 60 seconds cancels a pending local approval. <strong>Stop</strong> in chat interrupts the request. It cannot undo completed actions. Check the remote host before retrying an interrupted task. <code>/do stop</code> stops training or a pole routine. Voice has its own Stop speaking control.</p>
+<aside>Try <code>/app calculator</code> and choose Decline. Nothing should open. Try <code>/do wave</code> with movement enabled. Turn off the desktop permission, save and try the app command again. HALI should report that the action is disabled.</aside>
+</section>
+<section id="voice"><small>08 / Sound</small><h2>Enable spoken replies</h2>
+<p>On Voice choose <strong>Kyutai Pocket TTS · Azelma</strong>, then Preview voice. The English model runs on the CPU, locally, with no login. Enable Read new replies aloud and Save. The chat speaker button also controls muting. Replies start muted. Up to 1,200 characters are read aloud. Stop speaking interrupts audio.</p>
+<p>If you prefer a different accent, choose Windows speech, select an installed local voice and preview it. If Pocket TTS cannot run, HALI tries Windows speech. Check your Windows output device and volume. Input is typed. HALI does not record the microphone.</p></section>
+<section id="privacy"><small>09 / Privacy</small><h2>Where information goes</h2>
+<p>Direct chat sends recent turns and your new message. Gateways receive the task and a conversation identifier. They may retain messages or process them with external providers. A model can see information you type into a normal message. Approved slash-command notes stay on this PC. No personal gateway or model credentials come with HALI.</p>
+<p>Enable <strong>Resume</strong> to save the last 20 messages and an agent session identifier with Windows encryption. Returning to that connection restores the transcript. Without Resume, changing the active connection or exiting discards local chat. A gateway may remember earlier work independently. New chat starts another thread and clears remembered chat for the current connection. Changing the target, replacing a credential or disabling Resume resets the remembered thread.</p>
+<p>Select a saved connection and choose <strong>Forget</strong> to remove its local key, settings and saved thread. Revoke keys or remove remote history with the provider if needed.</p>
+<table><thead><tr><th>Location in File Explorer</th><th>Contents</th></tr></thead><tbody>
+<tr><td><code>%APPDATA%\hali-avatar-generic</code></td><td>Preferences, body, furniture, routines, connection addresses and encrypted credentials. Optional encrypted conversations. Notes and reminders are local plain text.</td></tr>
+<tr><td><code>%APPDATA%\hali-avatar-generic-face</code></td><td>Compact face preferences.</td></tr>
+</tbody></table>
+<p>For a clean settings reset, close both windows and rename the first two folders as backups. Never share those folders. To uninstall, exit both modes and remove the extracted app folder. Only remove your saved data if you are sure you no longer need it.</p></section>
+<section id="help"><small>10 / Diagnostics</small><h2>Fix a problem</h2>
+<h3>Updating an older installation</h3>
+<p>If an older version asks for a code, close it and open HALI.exe in the newly extracted folder. Keep your old settings and receipts.</p>
+<h3>Blank avatar or missing files</h3><p>Extract the full archive again to a new folder. Keep the resources directory with HALI.exe. Update your graphics driver. Use Movement or Furniture to return HALI to the main display.</p>
+<h3>Connection failed, 401 or 403</h3><p>Check the service is running and the port is correct. Re-enter the gateway token for an agent, or your model API key for direct chat. Check the credential has access to the selected agent. Do not paste credentials into chat.</p>
+<h3>No models, 404 or 409</h3><p>Confirm the API route is enabled, especially OpenClaw Chat Completions. Check the path prefix and /v1. Confirm the agent is available. If the session is archived, restore it in the gateway or use New chat. For a direct provider try the exact model ID manually.</p>
+<h3>Timeout, rate limit or task failure</h3><p>Check provider credit, model loading, the gateway's required context window and its own logs. Direct chat allows 90 seconds. Agent requests allow five minutes. Check whether the gateway finished the original action before resending. On a shared machine, review logs for private text before supplying a diagnostic excerpt.</p>
+<h3>Actions or speech are missing</h3><p>Save the correct active profile and check its permissions. Try a local command. If normal chat fails only with actions enabled, select a model with function calling or disable HALI actions. For voice, test Preview and check mute. See CREDITS.txt for licences.</p>
+<p><a href="#install">Return to first launch</a></p></section>
+</main></body></html>
