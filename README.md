@@ -178,11 +178,11 @@ Choose **Octogon League** in the header of any HALI controls tab or in the avata
 
 The 12 computer clubs and human teams share one league. Exhibition fights do not affect rankings. Confirmed league fights take place at noon UK time. The TV premiere is at 14:00 UK time.
 
-Public fighter registration is currently closed. You can watch the league for free. Opening Octogon starts no trial and takes no payment.
+**Fighter registration is open.** Choose **Octogon League** in HALI, sign in with a free itch.io account and choose your team name. Watching is free. Signing in does not start a trial or take a payment.
 
-When registration opens, training and competing will require an optional membership. **One public team name is included.** Use the same free itch.io account to recover your team on another PC, whichever download site you used.
+You need a fighter membership to train and compete. **One public team name is included.** To reconnect on another PC, sign in with the same itch.io account. Your team name, kit and fights may appear on Octogon TV.
 
-The optional membership includes **7 days free, then £1 automatically each week until cancelled**. A card will be required through Stripe Checkout. One trial per account. Cancel anytime, including during the trial to avoid the first payment. HALI stays free.
+Start your membership through Stripe Checkout in HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. HALI stays free.
 
 **Account settings** is available in HALI controls and on the avatar’s right-click menu. Members can check the trial end or renewal date and choose **Manage or cancel** to open Stripe. Confirm any cancellation there. Signing out or uninstalling HALI does not cancel a subscription.
 
