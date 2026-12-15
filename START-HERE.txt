@@ -1,5 +1,5 @@
 HALI  •  DESKTOP COMPANION
-Windows x64     /     1.3.8     /     Free edition
+Windows x64     /     1.3.11     /     Free edition
 
 FIRST RUN
 
@@ -9,6 +9,15 @@ The app is unsigned. Verify the source of your download before opening it.
 
 HALI is free. No purchase, account or code is needed. If upgrading, close
 both views and use a fresh folder. Keep your existing Windows profile.
+
+BOOKSHELF AND MESSAGES
+Open Furniture, then Bookshelf. Add PDFs or open the books folder.
+Select a spine and Read silently, or let HALI choose a book. She will
+leave a note on her pink pad. Open Message from HALI to write back.
+Only tick Include if you want your connected agent to see her note.
+PDFs are copied locally. Scans need selectable text. Use the checkbox
+in Bookshelf to turn off spontaneous reading and messages.
+In Movement select Hot air balloon, then Land or Stop to land early.
 Your avatar, editors and local voice can run offline.
 
 MESSAGES
@@ -19,11 +28,15 @@ Save. For the original appearance, choose Reset and then Save.
 
 OCTOGON  /  OPTIONAL FIGHTER MEMBERSHIP
 
-Choose Octogon League at the top of any HALI controls tab, then
+Choose Octogon League in the footer of HALI controls, then
 View league standings or Octogon TV. Spectators watch for free.
 People and computer clubs compete in one ranked league. Exhibition
 fighters never take league places or points. Your team, appearance
 and bouts can be shown on Octogon TV.
+
+In Replays, choose two exhibition fighters and select Watch expert fight.
+Jump to a move takes you to a special move in that bout. Trained fighters
+can also use these moves in new local sparring sessions.
 
 When registration is open, choose Sign in with itch.io. Use
 a free account, choose your public team name and confirm it in Stripe.
@@ -31,7 +44,7 @@ Use the same account to recover the team from either download site.
 Start the seven-day free trial in Stripe Checkout. A card is required.
 After seven days, Stripe automatically charges £1 every week until you
 cancel. To avoid the first payment, cancel before the trial ends.
-In HALI, open Account settings and choose Manage or cancel.
+In HALI controls, open Account and choose Manage or cancel.
 Confirm cancellation in Stripe to stop renewal.
 Your access lasts until the end of the trial or paid period. Read
 SETUP.html before registering. Your team name is public and permanent.

@@ -1,8 +1,14 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.9 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.9/HALI-1.3.9-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+[**Download HALI 1.3.11 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.11/HALI-1.3.11-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
 
-**New in 1.3.9**
+**New in 1.3.11**
+
+- **Bookshelf and messages** — Add a PDF under **Furniture → Bookshelf** or try one of the six included books. HALI can read silently, remember her page and leave a message on the pink notepad.
+- **Balloon and UFO** — Choose **Hot air balloon** or **Fly UFO** under Movement. Preview the tractor beam and approve each change before HALI moves or recycles a desktop shortcut.
+- **Octogon** — The red TV is built into the sign-in and league screens. Train opens during a league refresh. A drill can wait briefly for the refresh and will cancel if you change tabs. The title bar shows the running version.
+
+**Octogon replays**
 
 Open **Octogon League** in the footer and choose **Replays**. Expert exhibitions and new local sparring sessions can feature a 360° high kick, spinning backfist, leaping overhead punch, kick catch or ground choke. Use **Jump to a move** to see one again. Saved fights keep their original moves and scores.
 
@@ -35,13 +41,21 @@ Select any image to see it full size. The desktop scenes use a promotional wallp
 2. Choose **Extract All** and use a fresh folder. Keep the entire folder together.
 3. Open **HALI.exe**. Right-click the avatar for controls, drag to move, or double-click to chat.
 
-Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.9/HALI-1.3.9-Windows-x64.zip.sha256) using PowerShell.
+Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.11/HALI-1.3.11-Windows-x64.zip.sha256) using PowerShell.
 
 ~~~powershell
-Get-FileHash .\HALI-1.3.9-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\HALI-1.3.11-Windows-x64.zip -Algorithm SHA256
 ~~~
 
 AI chat is optional. Bring your own local model, provider account or agent gateway. HALI includes no chat model or API credits.
+
+## Bookshelf, messages and flight
+
+In **Furniture → Bookshelf**, select a spine and choose **Read silently** or let HALI pick a book. To add your own PDFs, use **Add PDFs** or open the books folder from the shelf. HALI looks in **Documents\HALI Books** by default, or **B:\HALI-Books** if that folder already exists. PDFs need selectable text. HALI keeps a local copy and saves your place.
+
+Open **Message from HALI** to read or reply on the separate pink pad. Use the bookshelf checkbox to pause spontaneous reading and notes. Choose **Include** only if you want to share her note with your connected agent.
+
+In **Movement**, try **Hot air balloon** or **Fly UFO**. Select **Land** to return. The tractor beam asks before changing a shortcut. Recycling a shortcut leaves the original program or file in place.
 
 ## Desktop controls
 
@@ -181,6 +195,8 @@ The 12 computer clubs and human teams share one league. Exhibition fights do not
 **Fighter registration is open.** Choose **Octogon League** in HALI, sign in with a free itch.io account and choose your team name. Watching is free. Signing in does not start a trial or take a payment.
 
 You need a fighter membership to train and compete. **One public team name is included.** To reconnect on another PC, sign in with the same itch.io account. Your team name, kit and fights may appear on Octogon TV.
+
+If you originally joined by invitation, use the private invitation copy and your original itch.io profile. If your existing team is missing, check the profile before starting another membership.
 
 Start your membership through Stripe Checkout in HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. HALI stays free.
 

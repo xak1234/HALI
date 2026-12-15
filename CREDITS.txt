@@ -1,4 +1,4 @@
-HALI Avatar  ·  Free edition 1.3.8
+HALI Avatar  ·  Free edition 1.3.11
 
 Artwork, avatar customisation and choreography
 HALI project. The rig and several source clips were made with the Tripo
@@ -37,3 +37,5 @@ https://creativecommons.org/licenses/by/4.0/
 The voice is synthesised. No speaker or contributor endorses HALI.
 Do not use the voice to impersonate anyone or mislead others.
 The above licences continue to apply to their respective components.
+
+PDF.js by Mozilla contributors (Apache 2.0). See resources/app/node_modules/pdfjs-dist/LICENSE, standard_fonts and cmaps for licences.
