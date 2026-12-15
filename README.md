@@ -1,10 +1,10 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.8 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.8/HALI-1.3.8-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+[**Download HALI 1.3.9 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.9/HALI-1.3.9-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
 
-**New in 1.3.8**
+**New in 1.3.9**
 
-Open **Octogon League** with the two boxing gloves. The table shows booked fights with a green countdown and marks the teams already due to fight. Choose the **OCTOGON** television for [Octogon TV](https://octogon.quantumbug.uk/) or the chat page to talk to HALI. You can now find membership details in **Account settings** on the HALI menu.
+Open **Octogon League** in the footer and choose **Replays**. Expert exhibitions and new local sparring sessions can feature a 360° high kick, spinning backfist, leaping overhead punch, kick catch or ground choke. Use **Jump to a move** to see one again. Saved fights keep their original moves and scores.
 
 HALI is free. No account, activation code or subscription is needed to use the desktop companion.
 
@@ -35,17 +35,17 @@ Select any image to see it full size. The desktop scenes use a promotional wallp
 2. Choose **Extract All** and use a fresh folder. Keep the entire folder together.
 3. Open **HALI.exe**. Right-click the avatar for controls, drag to move, or double-click to chat.
 
-Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.8/HALI-1.3.8-Windows-x64.zip.sha256) using PowerShell.
+Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.9/HALI-1.3.9-Windows-x64.zip.sha256) using PowerShell.
 
 ~~~powershell
-Get-FileHash .\HALI-1.3.8-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\HALI-1.3.9-Windows-x64.zip -Algorithm SHA256
 ~~~
 
 AI chat is optional. Bring your own local model, provider account or agent gateway. HALI includes no chat model or API credits.
 
 ## Desktop controls
 
-Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. The Octogon button stays in the header when you switch tabs.
+Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. You’ll find **Octogon League** and **Open Chat** beside **Stop** and **Exit** in the footer. Choose the television to watch [Octogon TV](https://octogon.quantumbug.uk/).
 
 <a href="images/08-Desktop-controls.jpg"><img width="410" alt="HALI movement controls, body adjuster, dance studio and Octogon button" src="images/08-Desktop-controls.jpg"></a>
 
@@ -172,7 +172,7 @@ Reminder delays use whole minutes from 1 to 43,200. Keep HALI running for alerts
 
 ## Watch Octogon for free
 
-Choose **Octogon League** in the header of any HALI controls tab or in the avatar menu. Select **View league standings** to see team positions, levels, records and points. Pick a fighter to view their kit. Spectators need no account or card.
+Choose **Octogon League** in the footer of any HALI controls tab or in the avatar menu. Select **View league standings** to see team positions, levels, records and points. Pick a fighter to view their kit. Spectators need no account or card.
 
 [![The Octogon spectator view with a fighter and the live league standings](images/09-Octogon-spectator.jpg)](images/09-Octogon-spectator.jpg)
 
@@ -184,7 +184,7 @@ You need a fighter membership to train and compete. **One public team name is in
 
 Start your membership through Stripe Checkout in HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. HALI stays free.
 
-**Account settings** is available in HALI controls and on the avatar’s right-click menu. Members can check the trial end or renewal date and choose **Manage or cancel** to open Stripe. Confirm any cancellation there. Signing out or uninstalling HALI does not cancel a subscription.
+Open **Account** in HALI controls to manage your membership. Members can check the trial end or renewal date and choose **Manage or cancel** to open Stripe. Confirm any cancellation there. Signing out or uninstalling HALI does not cancel a subscription.
 
 ## Updates and guides
 
