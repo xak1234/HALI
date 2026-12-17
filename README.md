@@ -2,7 +2,11 @@
 
 [**Download HALI 1.3.13 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
 
-[**Download Octogon Fight Camp 1.1.0 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.0/Octogon-1.1.0-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.0/Octogon-1.1.0-Windows-x64.zip.sha256) · [Watch Octogon TV](https://fightoctogon.win/)
+[**Download Octogon Fight Camp 1.1.1 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.1/Octogon-1.1.1-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.1/Octogon-1.1.1-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
+
+**Want to enter the league?** Open Fight Camp and choose **Register team & enter**. Train your fighter, set tactics and challenge other teams. [Watching and practice are free. See membership terms.](#watch-octogon-for-free)
+
+**Octogon 1.1.1** updates the TV links, upcoming fights feed and arena signs to [octogon.tv](https://octogon.tv/).
 
 **New in HALI 1.3.13 and Octogon 1.1.0**
 
@@ -60,7 +64,7 @@ In **Movement**, try **Hot air balloon** or **Fly UFO**. Select **Land** to retu
 
 ## Desktop controls
 
-Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. You’ll find **Octogon League** and **Open Chat** beside **Stop** and **Exit** in the footer. Choose the television to watch [Octogon TV](https://fightoctogon.win/).
+Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. You’ll find **Octogon League** and **Open Chat** beside **Stop** and **Exit** in the footer. Choose the television to watch [Octogon TV](https://octogon.tv/).
 
 <a href="images/08-Desktop-controls.jpg"><img width="410" alt="HALI movement controls, body adjuster, dance studio and Octogon button" src="images/08-Desktop-controls.jpg"></a>
 
@@ -193,15 +197,15 @@ Choose **Octogon League** in the footer of any HALI controls tab or in the avata
 
 The 12 computer clubs and human teams share one league. Exhibition fights do not affect rankings. Confirmed league fights take place at noon UK time. The TV premiere is at 14:00 UK time.
 
-**Fighter registration is open.** Choose **Octogon League** in HALI, sign in with a free itch.io account and choose your team name. Watching is free. Signing in does not start a trial or take a payment.
+**Fighter registration is open.** Open standalone Fight Camp or choose **Octogon League** in HALI. Select **Register team & enter**, sign in with a free itch.io account and choose a public team name. Watching is free. Signing in does not start a trial or take a payment.
 
 Local practice is free. You need a fighter membership for ranked training and competition. **One public team name is included.** To reconnect on another PC, sign in with the same itch.io account. Your team name, fighter appearance and fights may appear on Octogon TV.
 
 If you originally joined by invitation, use the private invitation copy and your original itch.io profile. If your existing team is missing, check the profile before starting another membership.
 
-Start your membership through Stripe Checkout in HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. HALI stays free.
+Start your membership through Stripe Checkout in Fight Camp or HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. HALI stays free.
 
-Open **Account** in HALI controls to manage your membership. Members can check the trial end or renewal date and choose **Manage or cancel** to open Stripe. Confirm any cancellation there. Signing out or uninstalling HALI does not cancel a subscription.
+In Fight Camp, select **Manage membership**. In HALI, open **Account** in the controls. Members can check the trial end or renewal date and choose **Manage or cancel** to open Stripe. Confirm any cancellation there. Signing out or uninstalling HALI does not cancel a subscription.
 
 ## Updates and guides
 
