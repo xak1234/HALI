@@ -1,16 +1,17 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.11 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.11/HALI-1.3.11-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+[**Download HALI 1.3.13 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
 
-**New in 1.3.11**
+[**Download Octogon Fight Camp 1.1.0 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.0/Octogon-1.1.0-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.0/Octogon-1.1.0-Windows-x64.zip.sha256) · [Watch Octogon TV](https://fightoctogon.win/)
 
-- **Bookshelf and messages** — Add a PDF under **Furniture → Bookshelf** or try one of the six included books. HALI can read silently, remember her page and leave a message on the pink notepad.
-- **Balloon and UFO** — Choose **Hot air balloon** or **Fly UFO** under Movement. Preview the tractor beam and approve each change before HALI moves or recycles a desktop shortcut.
-- **Octogon** — The red TV is built into the sign-in and league screens. Train opens during a league refresh. A drill can wait briefly for the refresh and will cancel if you change tabs. The title bar shows the running version.
+**New in HALI 1.3.13 and Octogon 1.1.0**
 
-**Octogon replays**
+- **Fighter** brings together your fight kit and body adjustments. Choose your build, skin tone, hair and 18 facial settings. Booking a fight locks your fighter’s appearance until the bout finishes.
+- **Training → Advanced** lists nine techniques and the basics you need for each one. Earlier qualifying drills count. Six advanced techniques can feature in new ranked replays.
+- **Fight replays** feature closer exchanges, revised defence, ground strikes, choke escapes and impact reactions. Existing results are preserved.
+- **HALI’s body adjuster** uses the same compact controls. You can save your desktop look separately from your team fighter.
 
-Open **Octogon League** in the footer and choose **Replays**. Expert exhibitions and new local sparring sessions can feature a 360° high kick, spinning backfist, leaping overhead punch, kick catch or ground choke. Use **Jump to a move** to see one again. Saved fights keep their original moves and scores.
+For standalone Octogon, extract the full ZIP into a fresh folder and open **Octogon.exe**. You can also play from **Octogon League** inside HALI. Both use the same league. Sign in with your original itch.io account to keep your team.
 
 HALI is free. No account, activation code or subscription is needed to use the desktop companion.
 
@@ -41,10 +42,10 @@ Select any image to see it full size. The desktop scenes use a promotional wallp
 2. Choose **Extract All** and use a fresh folder. Keep the entire folder together.
 3. Open **HALI.exe**. Right-click the avatar for controls, drag to move, or double-click to chat.
 
-Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.11/HALI-1.3.11-Windows-x64.zip.sha256) using PowerShell.
+Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip.sha256) using PowerShell.
 
 ~~~powershell
-Get-FileHash .\HALI-1.3.11-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\HALI-1.3.13-Windows-x64.zip -Algorithm SHA256
 ~~~
 
 AI chat is optional. Bring your own local model, provider account or agent gateway. HALI includes no chat model or API credits.
@@ -59,17 +60,17 @@ In **Movement**, try **Hot air balloon** or **Fly UFO**. Select **Land** to retu
 
 ## Desktop controls
 
-Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. You’ll find **Octogon League** and **Open Chat** beside **Stop** and **Exit** in the footer. Choose the television to watch [Octogon TV](https://octogon.quantumbug.uk/).
+Right-click HALI and open **HALI controls**. Choose a move, organise the furniture or open an editor. You’ll find **Octogon League** and **Open Chat** beside **Stop** and **Exit** in the footer. Choose the television to watch [Octogon TV](https://fightoctogon.win/).
 
 <a href="images/08-Desktop-controls.jpg"><img width="410" alt="HALI movement controls, body adjuster, dance studio and Octogon button" src="images/08-Desktop-controls.jpg"></a>
 
 ## Full body editor
 
-Right-click HALI and choose **Body adjuster**, or open **Movement → Body adjuster**. Move any of the 17 body sliders to see the change on the model and on your desktop. Choose **Save to HALI** to keep it.
+Open **Options → Body adjuster** and choose **Body**, **Face** or **Hair**. Preview changes to proportions, facial features, skin tone, hairstyle and outfit on the model. Choose **Save to HALI** to keep it.
 
 <table>
   <tr>
-    <td width="45%"><a href="images/05-Full-body-editor.jpg"><img src="images/05-Full-body-editor.jpg" alt="HALI in the full body editor with the hair, suit and all 17 body sliders visible"></a></td>
+    <td width="45%"><a href="images/05-Full-body-editor.jpg"><img src="images/05-Full-body-editor.jpg" alt="HALI in the full body editor with the hair, suit and body sliders visible"></a></td>
     <td width="55%" valign="top">
       <h3>Shape and appearance</h3>
       <p><strong>Height, head and neck</strong><br>Adjust overall height, head size, neck length and neck thickness.</p>
@@ -194,7 +195,7 @@ The 12 computer clubs and human teams share one league. Exhibition fights do not
 
 **Fighter registration is open.** Choose **Octogon League** in HALI, sign in with a free itch.io account and choose your team name. Watching is free. Signing in does not start a trial or take a payment.
 
-You need a fighter membership to train and compete. **One public team name is included.** To reconnect on another PC, sign in with the same itch.io account. Your team name, kit and fights may appear on Octogon TV.
+Local practice is free. You need a fighter membership for ranked training and competition. **One public team name is included.** To reconnect on another PC, sign in with the same itch.io account. Your team name, fighter appearance and fights may appear on Octogon TV.
 
 If you originally joined by invitation, use the private invitation copy and your original itch.io profile. If your existing team is missing, check the profile before starting another membership.
 
@@ -210,4 +211,4 @@ Use **Check for HALI updates** in the avatar menu. If upgrading from an older ed
 - [Full offline setup guide](SETUP.html) — open the copy included with HALI in your browser.
 - [Credits and third-party licences](CREDITS.txt)
 
-This repository hosts official Windows downloads, guides and screenshots. HALI is free to use and the application source repository is private.
+This repository hosts official Windows downloads, guides and screenshots. HALI is free to use and both source repositories are private.

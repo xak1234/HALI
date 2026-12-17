@@ -1,5 +1,5 @@
 HALI  •  DESKTOP COMPANION
-Windows x64     /     1.3.11     /     Free edition
+Windows x64     /     1.3.13     /     Free edition
 
 FIRST RUN
 
@@ -29,7 +29,15 @@ Save. For the original appearance, choose Reset and then Save.
 OCTOGON  /  OPTIONAL FIGHTER MEMBERSHIP
 
 Choose Octogon League in the footer of HALI controls, then
-View league standings or Octogon TV. Spectators watch for free.
+Local training, View league standings or Octogon TV. Watching and local
+training are free. Open Fighter for Fight kit and Body adjustment.
+Training > Advanced lists the basics for nine paired drills.
+
+DESKTOP APPEARANCE
+Open Options and choose Body adjuster. Use Body, Face and Hair for
+proportions, 18 facial controls, skin tone, hairstyles and outfit colours.
+Save to HALI keeps the desktop look separate from your league fighter.
+Save before a booking is confirmed. Editing reopens at the final bell.
 People and computer clubs compete in one ranked league. Exhibition
 fighters never take league places or points. Your team, appearance
 and bouts can be shown on Octogon TV.
