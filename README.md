@@ -2,11 +2,17 @@
 
 [**Download HALI 1.3.13 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
 
-[**Download Octogon Fight Camp 1.1.2 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.2/Octogon-1.1.2-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.2/Octogon-1.1.2-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
+[**Download Octogon Fight Camp 1.1.3 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.3/Octogon-1.1.3-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.3/Octogon-1.1.3-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
 
 **Want to enter the league?** Open Fight Camp and choose **Register team & enter**. Train your fighter, set tactics and challenge other teams. [Watching and practice are free. See membership terms.](#watch-octogon-for-free)
 
-**New in Octogon Fight Camp 1.1.2**
+**New in Octogon Fight Camp 1.1.3**
+
+- Fighters circle, cut angles and feint as they press their opponent towards the cage. Wrestling exchanges move across the mat and a head straddle can turn into a rolling reversal.
+- In expert exhibitions, a fighter may attempt an elbow drop after a throw if there is enough time. The opponent can roll clear. League scoring stays the same.
+- Open **Replays → Watch movement demo** to try the new replay controls. Select **Jump to a move** to see either sequence again.
+
+**Also in Octogon Fight Camp 1.1.2**
 
 - **Fighter → Emblem** lets you design a team badge or import a PNG or JPEG. Select **Save fighter** to place it above the number on the front and back of your shirt. Ranked emblems are public.
 - **Training** adds timed targets and skill-specific follow-ups. Earn combo shields, double style points and medals, then check your personal bests under **Skills**.
