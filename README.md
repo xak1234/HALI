@@ -2,11 +2,15 @@
 
 [**Download HALI 1.3.13 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
 
-[**Download Octogon Fight Camp 1.1.1 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.1/Octogon-1.1.1-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.1/Octogon-1.1.1-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
+[**Download Octogon Fight Camp 1.1.2 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.2/Octogon-1.1.2-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.2/Octogon-1.1.2-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
 
 **Want to enter the league?** Open Fight Camp and choose **Register team & enter**. Train your fighter, set tactics and challenge other teams. [Watching and practice are free. See membership terms.](#watch-octogon-for-free)
 
-**Octogon 1.1.1** updates the TV links, upcoming fights feed and arena signs to [octogon.tv](https://octogon.tv/).
+**New in Octogon Fight Camp 1.1.2**
+
+- **Fighter → Emblem** lets you design a team badge or import a PNG or JPEG. Select **Save fighter** to place it above the number on the front and back of your shirt. Ranked emblems are public.
+- **Training** adds timed targets and skill-specific follow-ups. Earn combo shields, double style points and medals, then check your personal bests under **Skills**.
+- **Body adjustment** keeps a steady camera scale in the full-body views so you can see how much your fighter grows or shrinks.
 
 **New in HALI 1.3.13 and Octogon 1.1.0**
 
