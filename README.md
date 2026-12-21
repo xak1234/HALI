@@ -1,6 +1,26 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.13 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip) · [Latest release](https://github.com/xak1234/HALI/releases/latest) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+[**Download HALI 1.3.14 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.14/HALI-1.3.14-Windows-x64.zip) · [Release notes](https://github.com/xak1234/HALI/releases/tag/v1.3.14) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+
+Meet HALI, an animated 3D companion who lives on your desktop. Give her a spot to sit, watch her ride a bike across your screen, or leave a book on her shelf and see what she writes back. You can also switch to a compact face when you need more room to work.
+
+Personalise HALI's face, hair, outfit and proportions, choose a voice and arrange her furniture around your desktop. The avatar, customisation tools and local voice work offline. If you want AI conversations, connect your own provider or local agent.
+
+This is the complete Windows app. No previous version, furniture installer, account or activation code is needed to get started.
+
+[Install HALI](#get-started) | [Upgrade safely](#updating-an-existing-installation) | [Set up an agent](#optional-ai-setup)
+
+## Interactive furniture
+
+Open **HALI controls > Furniture**. Tick an item to show it on your desktop. Right-click a piece and choose Close to hide it.
+- **Spinning wheel** Select Spin wheel to attach HALI in a star pose. The wheel turns clockwise. Click the board to fire arrows, scroll over it to adjust the speed, or drag it around with or without HALI attached. Select Stop HALI to release her.
+- **Suspended swing** Select Use swing. Drag to build momentum and scroll to change the cable length.
+- **Exercise board** Select Use board. Adjust height and rotation with the sliders. While HALI is on the board, scroll to change the height or hold Shift and scroll to rotate it.
+- **Bookshelf** Choose from six stories or add your own PDFs with selectable text. Pick a spine and select Read silently, or let HALI choose. Open Message from HALI to read her note and reply.
+
+The Spectrum Monitor remains part of the separate Octogon plugin pack.
+
+## Octogon Fight Camp
 
 [**Download Octogon Fight Camp 1.1.3 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.3/Octogon-1.1.3-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.3/Octogon-1.1.3-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
 
@@ -18,7 +38,7 @@
 - **Training** adds timed targets and skill-specific follow-ups. Earn combo shields, double style points and medals, then check your personal bests under **Skills**.
 - **Body adjustment** keeps a steady camera scale in the full-body views so you can see how much your fighter grows or shrinks.
 
-**New in HALI 1.3.13 and Octogon 1.1.0**
+**Previously in HALI 1.3.13 and Octogon 1.1.0**
 
 - **Fighter** brings together your fight kit and body adjustments. Choose your build, skin tone, hair and 18 facial settings. Booking a fight locks your fighter’s appearance until the bout finishes.
 - **Training → Advanced** lists nine techniques and the basics you need for each one. Earlier qualifying drills count. Six advanced techniques can feature in new ranked replays.
@@ -52,17 +72,41 @@ Select any image to see it full size. The desktop scenes use a promotional wallp
 
 ## Get started
 
-1. Download the Windows ZIP from **Releases** above. The green Code button downloads the guides and screenshots.
-2. Choose **Extract All** and use a fresh folder. Keep the entire folder together.
-3. Open **HALI.exe**. Right-click the avatar for controls, drag to move, or double-click to chat.
+1. Download [HALI-1.3.14-Windows-x64.zip](https://github.com/xak1234/HALI/releases/download/v1.3.14/HALI-1.3.14-Windows-x64.zip). You'll need Windows 10 or 11 (64-bit) with WebGL 2 support.
+2. Right-click the ZIP in File Explorer and select **Extract All**. Choose a new folder, such as HALI in your Documents folder.
+3. Open the extracted folder and double-click **HALI.exe**. Keep the whole folder together, including resources. Running the EXE from inside the ZIP won't work correctly.
+4. Right-click HALI and select HALI controls. Try Movement, then open Furniture to place your first item. For the full guide, open SETUP.html in the extracted folder.
 
-Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.13/HALI-1.3.13-Windows-x64.zip.sha256) using PowerShell.
+Windows 10 or 11 x64, WebGL 2 and at least 1 GB free for extraction are required. The included English voice needs AVX2. You can also use an installed Windows voice. This portable application is unsigned. Check the ZIP against the [SHA-256 file](https://github.com/xak1234/HALI/releases/download/v1.3.14/HALI-1.3.14-Windows-x64.zip.sha256) using PowerShell.
 
 ~~~powershell
-Get-FileHash .\HALI-1.3.13-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\HALI-1.3.14-Windows-x64.zip -Algorithm SHA256
 ~~~
 
 AI chat is optional. Bring your own local model, provider account or agent gateway. HALI includes no chat model or API credits.
+
+## Updating an existing installation
+
+1. Close both HALI views and keep your old installation folder.
+2. Press Windows + R, type `%APPDATA%` and press Enter. Copy the `hali-avatar-generic` and `hali-avatar-generic-face` folders, if present, to a private backup location. Keep a separate copy of any original PDFs.
+3. Extract the new ZIP to a fresh folder and run HALI.exe using the same PC and Windows account. Both versions share your profile, so keeping the old app folder alone won't back up your settings.
+4. Open Controls > Agents to check your saved connection. An empty key field can be normal. If Keep the key saved for this address appears, leave it ticked. Don't select **Forget** unless you want to remove the connection and its local chat.
+
+Upgrades tested from 1.3.11 and 1.3.13 retained saved agent profiles, model choices, permissions, encrypted keys and remembered chat. Changing computers or Windows accounts may require you to enter your keys again.
+
+## Optional AI setup
+
+Right-click HALI and choose Agent connections. Select your provider, enter its server address and model or agent ID, and enter a key if required. Test sends a short prompt and may incur provider charges. Select Save & use, then double-click HALI to chat.
+
+Tick Resume this conversation after restart to keep the last 20 messages encrypted on this PC. Only enable HALI actions if you want them. Review permissions for movement, notes and desktop apps. Connected gateways such as Hermes and OpenClaw can have their own tools and permissions.
+
+Updating an existing installation
+1. Close both HALI views and keep your old installation folder.
+2. Press Windows + R, type %APPDATA% and press Enter. Copy the hali-avatar-generic and hali-avatar-generic-face folders, if present, to a private backup location. Keep a separate copy of any original PDFs.
+3. Extract the new ZIP to a fresh folder and run HALI.exe using the same PC and Windows account. Both versions share your profile, so keeping the old app folder alone won't back up your settings.
+4. Open Controls > Agents to check your saved connection. An empty key field can be normal. If Keep the key saved for this address appears, leave it ticked. Don't select Forget unless you want to remove the connection and its local chat.
+
+Upgrades tested from 1.3.11 and 1.3.13 retained saved agent profiles, model choices, permissions, encrypted keys and remembered chat. Changing computers or Windows accounts may require you to enter your keys again.
 
 ## Bookshelf, messages and flight
 

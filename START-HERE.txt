@@ -1,5 +1,5 @@
 HALI  •  DESKTOP COMPANION
-Windows x64     /     1.3.13     /     Free edition
+Windows x64     /     1.3.14     /     Free edition
 
 FIRST RUN
 
@@ -9,6 +9,20 @@ The app is unsigned. Verify the source of your download before opening it.
 
 HALI is free. No purchase, account or code is needed. If upgrading, close
 both views and use a fresh folder. Keep your existing Windows profile.
+
+UPGRADING FROM HALI FREE
+Close both HALI views and extract into a new folder. Keep the old folder
+and back up %APPDATA%\hali-avatar-generic and %APPDATA%\hali-avatar-generic-face
+if present. Use the same Windows account on this computer. No furniture
+installer is needed. Do not run an older installer over this download.
+
+INTERACTIVE FURNITURE
+Open Controls > Furniture. Drag the suspended swing to build momentum.
+Scroll to change the cable length. Use the exercise board sliders to set
+height and rotation. Scroll over the occupied board to adjust height or
+hold Shift and scroll to rotate it. Click the spinning wheel to fire arrows
+once HALI is attached. Drag to reposition it and scroll to change speed.
+Stop HALI releases her. Right-click a piece and choose Close to hide it.
 
 BOOKSHELF AND MESSAGES
 Open Furniture, then Bookshelf. Add PDFs or open the books folder.
