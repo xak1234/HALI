@@ -22,7 +22,7 @@ The Spectrum Monitor remains part of the separate Octogon plugin pack.
 
 ## Octogon Fight Camp
 
-[**Download Octogon Fight Camp 1.1.3 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.3/Octogon-1.1.3-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.1.3/Octogon-1.1.3-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
+[**Download Octogon Fight Camp 1.2.56 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.2.56/Octogon-1.2.56-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.2.56/Octogon-1.2.56-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
 
 **Want to enter the league?** Open Fight Camp and choose **Register team & enter**. Train your fighter, set tactics and challenge other teams. [Watching and practice are free. See membership terms.](#watch-octogon-for-free)
 
