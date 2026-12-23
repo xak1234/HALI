@@ -47,7 +47,7 @@ The Spectrum Monitor remains part of the separate Octogon plugin pack.
 
 For standalone Octogon, extract the full ZIP into a fresh folder and open **Octogon.exe**. You can also play from **Octogon League** inside HALI. Both use the same league. Sign in with your original itch.io account to keep your team.
 
-HALI is free. No account, activation code or subscription is needed to use the desktop companion.
+HALI 1.3.14 is the free demo. No account, activation code or subscription is needed to use it. The next version, 1.4.0, will be a paid upgrade.
 
 [Get started](#get-started) · [Full body editor](#full-body-editor) · [Dance studio](#dance-studio) · [All desktop actions](#all-desktop-actions) · [Agent interconnect](#agent-interconnect)
 
@@ -269,4 +269,4 @@ Use **Check for HALI updates** in the avatar menu. If upgrading from an older ed
 - [Full offline setup guide](SETUP.html) — open the copy included with HALI in your browser.
 - [Credits and third-party licences](CREDITS.txt)
 
-This repository hosts official Windows downloads, guides and screenshots. HALI is free to use and both source repositories are private.
+This repository hosts official Windows downloads, guides and screenshots. HALI 1.3.14 is the free demo and 1.4.0 will be paid. Both source repositories are private.
