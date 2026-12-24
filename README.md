@@ -1,12 +1,22 @@
 # HALI Desktop Companion
 
-[**Download HALI 1.3.14 for Windows x64**](https://github.com/xak1234/HALI/releases/download/v1.3.14/HALI-1.3.14-Windows-x64.zip) · [Release notes](https://github.com/xak1234/HALI/releases/tag/v1.3.14) · [itch.io listing](https://mateusrod3.itch.io/hali-desktop-companion)
+[![HALI & Luna desktop companions for Windows, version 1.4.0. Get the paid edition on itch.io.](images/HALI-Luna-1.4.0.webp)](https://mateusrod3.itch.io/ultimate-hali-collectors-edition)
+
+### [Get HALI & Luna 1.4.0 on itch.io · £6.99](https://mateusrod3.itch.io/ultimate-hali-collectors-edition)
+
+Give HALI a rival at the other end of your desktop. Watch Luna sink a basket, hear the comeback when she misses, then put on a track and see them dance in sync. Chat hands-free with either companion or download the optional local AI model for offline chat without an API key.
+
+**One purchase covers two Windows PCs.** Activate with your itch.io account or use another device to activate an offline PC. Both companions are included.
+
+## Free download · HALI 1.3.14
+
+[**Download the free Windows x64 demo**](https://github.com/xak1234/HALI/releases/download/v1.3.14/HALI-1.3.14-Windows-x64.zip) · [Release notes](https://github.com/xak1234/HALI/releases/tag/v1.3.14) · [Free demo on itch.io](https://mateusrod3.itch.io/hali-desktop-companion)
 
 Meet HALI, an animated 3D companion who lives on your desktop. Give her a spot to sit, watch her ride a bike across your screen, or leave a book on her shelf and see what she writes back. You can also switch to a compact face when you need more room to work.
 
 Personalise HALI's face, hair, outfit and proportions, choose a voice and arrange her furniture around your desktop. The avatar, customisation tools and local voice work offline. If you want AI conversations, connect your own provider or local agent.
 
-This is the complete Windows app. No previous version, furniture installer, account or activation code is needed to get started.
+The free demo runs on its own. You can start without an account, activation code or separate furniture installer. The setup guides and screenshots below cover 1.3.14.
 
 [Install HALI](#get-started) | [Upgrade safely](#updating-an-existing-installation) | [Set up an agent](#optional-ai-setup)
 
@@ -21,6 +31,8 @@ Open **HALI controls > Furniture**. Tick an item to show it on your desktop. Rig
 The Spectrum Monitor remains part of the separate Octogon plugin pack.
 
 ## Octogon Fight Camp
+
+These downloads and league controls are for standalone Fight Camp and the older HALI demo. In HALI 1.4.0, the TV button opens [octogon.tv](https://octogon.tv/) in your browser.
 
 [**Download Octogon Fight Camp 1.2.56 for Windows x64**](https://github.com/xak1234/HALI/releases/download/octogon-v1.2.56/Octogon-1.2.56-Windows-x64.zip) · [Octogon SHA-256](https://github.com/xak1234/HALI/releases/download/octogon-v1.2.56/Octogon-1.2.56-Windows-x64.zip.sha256) · [Watch Octogon TV](https://octogon.tv/)
 
@@ -45,9 +57,9 @@ The Spectrum Monitor remains part of the separate Octogon plugin pack.
 - **Fight replays** feature closer exchanges, revised defence, ground strikes, choke escapes and impact reactions. Existing results are preserved.
 - **HALI’s body adjuster** uses the same compact controls. You can save your desktop look separately from your team fighter.
 
-For standalone Octogon, extract the full ZIP into a fresh folder and open **Octogon.exe**. You can also play from **Octogon League** inside HALI. Both use the same league. Sign in with your original itch.io account to keep your team.
+For standalone Octogon, extract the full ZIP into a fresh folder and open **Octogon.exe**. In the 1.3.14 demo, you can also play from **Octogon League** inside HALI. Both use the same league. Sign in with your original itch.io account to keep your team.
 
-HALI 1.3.14 is the free demo. No account, activation code or subscription is needed to use it. The next version, 1.4.0, will be a paid upgrade.
+## HALI 1.3.14 demo guide
 
 [Get started](#get-started) · [Full body editor](#full-body-editor) · [Dance studio](#dance-studio) · [All desktop actions](#all-desktop-actions) · [Agent interconnect](#agent-interconnect)
 
@@ -245,7 +257,7 @@ Reminder delays use whole minutes from 1 to 43,200. Keep HALI running for alerts
 
 ## Watch Octogon for free
 
-Choose **Octogon League** in the footer of any HALI controls tab or in the avatar menu. Select **View league standings** to see team positions, levels, records and points. Pick a fighter to view their kit. Spectators need no account or card.
+In the HALI 1.3.14 demo, choose **Octogon League** in the footer of any controls tab or in the avatar menu. Select **View league standings** to see team positions, levels, records and points. Pick a fighter to view their kit. Spectators need no account or card.
 
 [![The Octogon spectator view with a fighter and the live league standings](images/09-Octogon-spectator.jpg)](images/09-Octogon-spectator.jpg)
 
@@ -257,16 +269,16 @@ Local practice is free. You need a fighter membership for ranked training and co
 
 If you originally joined by invitation, use the private invitation copy and your original itch.io profile. If your existing team is missing, check the profile before starting another membership.
 
-Start your membership through Stripe Checkout in Fight Camp or HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. HALI stays free.
+Start your membership through Stripe Checkout in Fight Camp or HALI. You get **7 days free, then £1 automatically each week until cancelled**. A card is required. You get one trial per account. Cancel before the trial ends to avoid the first payment. The HALI 1.3.14 demo stays free.
 
 In Fight Camp, select **Manage membership**. In HALI, open **Account** in the controls. Members can check the trial end or renewal date and choose **Manage or cancel** to open Stripe. Confirm any cancellation there. Signing out or uninstalling HALI does not cancel a subscription.
 
 ## Updates and guides
 
-Use **Check for HALI updates** in the avatar menu. If upgrading from an older edition, close both views and extract the full new ZIP into a fresh folder. Keep your Windows profile to retain your settings. You can leave any previous activation files alone.
+For [HALI & Luna 1.4.0](https://mateusrod3.itch.io/ultimate-hali-collectors-edition), get updates from your itch.io purchase page. For the free demo, use **Check for HALI updates** in the avatar menu. If upgrading from an older edition, close both views and extract the full new ZIP into a fresh folder. Keep your Windows profile to retain your settings. You can leave any previous activation files alone.
 
 - [Quick start](START-HERE.txt)
 - [Full offline setup guide](SETUP.html) — open the copy included with HALI in your browser.
 - [Credits and third-party licences](CREDITS.txt)
 
-This repository hosts official Windows downloads, guides and screenshots. HALI 1.3.14 is the free demo and 1.4.0 will be paid. Both source repositories are private.
+This repository hosts the free HALI 1.3.14 download, guides and screenshots. [Buy HALI & Luna 1.4.0 for Windows on itch.io](https://mateusrod3.itch.io/ultimate-hali-collectors-edition).
